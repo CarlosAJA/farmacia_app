@@ -56,9 +56,9 @@
 
 .form-grid {
   display: grid;
-  /* 👇 LA MAGIA: 'auto-fit' hace que los inputs se acomoden solos. 
-     Si la pantalla es grande pone 4 columnas, si es laptop pone 2 o 1 */
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+  /* 👇 LA MAGIA: 'auto-fit' y 'minmax' con un valor más pequeño (180px) 
+     permite que en laptops quepan 2 columnas y en escritorio 3 o 4 */
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
   gap: 15px;
   width: 100%;
   box-sizing: border-box;
