@@ -24,10 +24,9 @@
   overflow-x: hidden;
   background-color: #f4f6f9;
   padding: 30px;
-  /* 👇 ESTO OBLIGA A CENTRAR LOS CONTENEDORES HIJOS 👇 */
-  display: flex;
-  flex-direction: column;
-  align-items: center; 
+   /* 👇 QUITAMOS EL DISPLAY FLEX PARA QUE NO CORTE LA TABLA 👇 */
+  display: block; 
+   
 }
 
 /* ========================================= */
@@ -49,7 +48,7 @@
 .gestion-clientes,
 .gestion-caja{
   width: 100%;
-  max-width: 1300px;
+  max-width: 1400px;
   margin: 0 auto !important;
   box-sizing: border-box;
 }

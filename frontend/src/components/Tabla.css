@@ -13,7 +13,7 @@
 
 .tabla-generica {
   width: 100%;
-  min-width: 900px; /* 👈 Fuerza a la tabla a medir al menos 900px para que no se aplasten las columnas */
+  min-width: 950px; /* 👈 Fuerza a la tabla a medir al menos 900px para que no se aplasten las columnas */
   border-collapse: collapse;
   background: white;
 }
