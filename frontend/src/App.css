@@ -15,13 +15,25 @@
   overflow-y: auto;
 }
 
-/* Área de contenido (Aquí está la magia) */
+/* Área de contenido */
 .app-main-content {
   flex: 1;
-  min-width: 0; /* 👈 Evita que las tablas empujen todo el layout hacia la derecha */
+  min-width: 0; 
   height: 100vh;
   overflow-y: auto;
+  overflow-x: hidden;
+  background-color: #f4f6f9;
+  
+  /* 👇 ESTAS 3 LÍNEAS CENTRAN EL CONTENIDO 👇 */
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+/* 👇 ESTO LE DA UN ANCHO MÁXIMO A LAS PANTALLAS Y LAS CENTRA 👇 */
+.app-main-content > * {
+  width: 100%;
+  max-width: 1400px; /* Puedes ajustar esto si quieres que ocupe más o menos espacio */
   padding: 20px;
   box-sizing: border-box;
-  background-color: #f4f6f9;
 }
