@@ -5,7 +5,7 @@
 
 .tabla-scroll {
   width: 100%;
-  overflow-x: auto; /* 👈 Hace que la tabla tenga scroll horizontal si no cabe */
+  overflow-x: auto; /* 👈 La tabla tendrá su propia barra de scroll horizontal interna */
   margin-bottom: 15px;
   border-radius: 8px;
   box-shadow: 0 1px 3px rgba(0,0,0,0.1);
@@ -13,10 +13,12 @@
 
 .tabla-generica {
   width: 100%;
-  min-width: 950px; /* 👈 Obliga a la tabla a medir al menos esto, evitando que se aplasten las columnas */
+  min-width: 900px; /* 👈 Fuerza a la tabla a medir al menos 900px para que no se aplasten las columnas */
   border-collapse: collapse;
   background: white;
 }
+
+/* ... tus estilos de th y td ... */
 
 .tabla-generica thead {
   background: #34495e;
@@ -67,23 +69,18 @@
 
 .tabla-filtros {
   display: flex;
+  flex-wrap: wrap; /* 👈 Si no caben los filtros, se bajan a la siguiente línea */
   gap: 10px;
   align-items: center;
   margin-bottom: 15px;
-  flex-wrap: wrap;
-  padding: 12px;
-  background: #f8f9fa;
-  border-radius: 6px;
-  border: 1px solid #e0e0e0;
 }
 
 .filtro-busqueda {
-  flex: 1;
-  min-width: 200px;
+  flex: 1; /* 👈 Ocupa el espacio disponible */
+  min-width: 200px; /* Pero si la pantalla es muy chica, no se encoge de más */
   padding: 8px 12px;
   border: 1px solid #ccc;
-  border-radius: 4px;
-  font-size: 14px;
+  border-radius: 6px;
 }
 
 .filtro-busqueda:focus {

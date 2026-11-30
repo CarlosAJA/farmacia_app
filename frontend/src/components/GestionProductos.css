@@ -56,30 +56,22 @@
 
 .form-grid {
   display: grid;
-  /* auto-fit hace que en pantallas pequeñas los inputs se pongan uno debajo del otro sin salirse */
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+  /* 👇 LA MAGIA: 'auto-fit' hace que los inputs se acomoden solos. 
+     Si la pantalla es grande pone 4 columnas, si es laptop pone 2 o 1 */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
   gap: 15px;
   width: 100%;
-}
-
-.form-grid input,
-.form-grid select {
-  padding: 8px 12px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  font-size: 14px;
-}
-
-.form-producto textarea {
-  width: 100%;
-  padding: 8px 12px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  font-size: 14px;
-  margin-bottom: 12px;
-  resize: vertical;
   box-sizing: border-box;
 }
+
+/* Asegurarnos de que los inputs no se salgan de su celda */
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
 
 .checkbox-label {
   display: flex;
