@@ -75,10 +75,10 @@ export default function CambiarPasswordModal({ onClose }) {
           </div>
 
           <div className="modal-botones-pwd">
-            <button type="button" onClick={onClose} className="btn-cancelar-pwd">
+            <button type="button" onClick={onClose} className="btn-secundario">
               Cancelar
             </button>
-            <button type="submit" className="btn-guardar-pwd" disabled={cargando}>
+            <button type="submit" className="btn-primario" disabled={cargando}>
               {cargando ? 'Guardando...' : 'Guardar Cambios'}
             </button>
           </div>

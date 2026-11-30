@@ -1,19 +1,6 @@
-.dashboard-container {
-  padding: 20px;
-  max-width: 1400px;
-  margin: 0 auto;
-}
-
-.dashboard-container h1 {
-  color: #2c3e50;
-  margin-bottom: 5px;
-}
-
-.subtitulo {
-  color: #7f8c8d;
-  margin-bottom: 25px;
-}
-
+/* ========================================= */
+/* ESTADO DE CARGA                           */
+/* ========================================= */
 .dashboard-loading {
   padding: 50px;
   text-align: center;
@@ -21,10 +8,12 @@
   font-size: 18px;
 }
 
-/* KPIs */
+/* ========================================= */
+/* TARJETAS KPI (Indicadores superiores)     */
+/* ========================================= */
 .kpi-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* 👈 Se adapta solo */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
   gap: 15px;
   margin-bottom: 25px;
 }
@@ -64,13 +53,16 @@
   margin-top: 4px;
 }
 
+/* Colores de los bordes de las tarjetas */
 .kpi-primary { border-left-color: #3498db; }
 .kpi-success { border-left-color: #27ae60; }
 .kpi-info-card { border-left-color: #9b59b6; }
 .kpi-warning { border-left-color: #f39c12; }
 .kpi-danger { border-left-color: #e74c3c; }
 
-/* Gráficos */
+/* ========================================= */
+/* GRÁFICOS                                  */
+/* ========================================= */
 .graficos-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -96,6 +88,7 @@
   font-size: 16px;
   color: #34495e;
   margin-bottom: 20px;
+  text-align: center;
 }
 
 .grafico-wrapper {
@@ -105,14 +98,9 @@
   justify-content: center;
 }
 
-.sin-datos {
-  color: #95a5a6;
-  font-style: italic;
-  text-align: center;
-  padding: 40px 20px;
-}
-
-/* Tabla de alertas */
+/* ========================================= */
+/* TABLA DE ALERTAS                          */
+/* ========================================= */
 .card-alertas {
   background: white;
   border-radius: 8px;
@@ -125,6 +113,7 @@
   font-size: 16px;
   color: #c0392b;
   margin-bottom: 15px;
+  text-align: center;
 }
 
 .tabla-alertas {
@@ -158,4 +147,5 @@
   font-weight: 600;
   background: #fadbd8;
   color: #922b21;
+  display: inline-block;
 }

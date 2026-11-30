@@ -1,31 +1,6 @@
-.gestion-usuarios {
-  padding: 20px;
-  max-width: 1400px;
-  margin: 0 auto;
-}
-
-.gestion-usuarios h1 {
-  color: #2c3e50;
-  margin-bottom: 5px;
-  font-size: 28px;
-  text-align: center;
-}
-
-.gestion-usuarios .subtitle {
-  color: #7f8c8d;
-  margin-bottom: 25px;
-  font-size: 14px;
-  text-align: center;
-}
-
-.gestion-usuarios .titulo-tabla {
-  color: #34495e;
-  margin: 30px 0 15px;
-  font-size: 20px;
-  text-align: center;
-}
-
-/* ============ ALERTAS ============ */
+/* ========================================= */
+/* ALERTAS ESPECÍFICAS DEL MÓDULO            */
+/* ========================================= */
 .alerta-msg {
   padding: 12px 18px;
   border-radius: 6px;
@@ -46,7 +21,9 @@
   border-left: 4px solid #e74c3c;
 }
 
-/* ============ FORMULARIO ============ */
+/* ========================================= */
+/* FORMULARIO DE ALTA                        */
+/* ========================================= */
 .form-usuario {
   background: #f8f9fa;
   padding: 25px;
@@ -109,7 +86,8 @@
   margin-top: 5px;
 }
 
-.btn-primario {
+/* Botón de alta (Verde, reemplaza al btn-primario global) */
+.btn-alta {
   padding: 10px 22px;
   background: #27ae60;
   color: white;
@@ -121,16 +99,18 @@
   transition: background 0.2s;
 }
 
-.btn-primario:hover:not(:disabled) {
+.btn-alta:hover:not(:disabled) {
   background: #229954;
 }
 
-.btn-primario:disabled {
+.btn-alta:disabled {
   background: #95a5a6;
   cursor: not-allowed;
 }
 
-/* ============ BADGES ============ */
+/* ========================================= */
+/* BADGES DE ROLES Y ESTADO                  */
+/* ========================================= */
 .badge {
   padding: 4px 12px;
   border-radius: 12px;
@@ -140,37 +120,17 @@
   white-space: nowrap;
 }
 
-.rol-admin {
-  background: #d6eaf8;
-  color: #1b4f72;
-}
+.rol-admin { background: #d6eaf8; color: #1b4f72; }
+.rol-vendedor { background: #d5f5e3; color: #196f3d; }
+.rol-farmaceutico { background: #fdebd0; color: #7e5109; }
+.rol-almacenero { background: #e8daef; color: #512e5f; }
 
-.rol-vendedor {
-  background: #d5f5e3;
-  color: #196f3d;
-}
+.estado-activo { background: #d4efdf; color: #196f3d; }
+.estado-inactivo { background: #fadbd8; color: #922b21; }
 
-.rol-farmaceutico {
-  background: #fdebd0;
-  color: #7e5109;
-}
-
-.rol-almacenero {
-  background: #e8daef;
-  color: #512e5f;
-}
-
-.estado-activo {
-  background: #d4efdf;
-  color: #196f3d;
-}
-
-.estado-inactivo {
-  background: #fadbd8;
-  color: #922b21;
-}
-
-/* ============ BOTONES DE ACCIÓN ============ */
+/* ========================================= */
+/* BOTONES DE ACCIÓN DE LA TABLA             */
+/* ========================================= */
 .btn-baja {
   padding: 6px 14px;
   background: #e74c3c;
@@ -184,23 +144,8 @@
   white-space: nowrap;
 }
 
-.btn-baja:hover {
-  background: #c0392b;
-}
+.btn-baja:hover { background: #c0392b; }
 
-.txt-baja {
-  color: #95a5a6;
-  font-style: italic;
-  font-size: 13px;
-}
-
-.txt-sin-sucursal {
-  color: #95a5a6;
-  font-style: italic;
-  font-size: 13px;
-  white-space: nowrap;
-}
-/* Botones de la tabla */
 .btn-editar {
   padding: 6px 12px;
   background: #f39c12;
@@ -221,7 +166,16 @@
   font-size: 13px;
 }
 
-/* Modal (si no lo tienes ya) */
+.txt-baja, .txt-sin-sucursal {
+  color: #95a5a6;
+  font-style: italic;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* ========================================= */
+/* MODAL (Específico de este módulo)         */
+/* ========================================= */
 .modal-overlay {
   position: fixed;
   inset: 0;

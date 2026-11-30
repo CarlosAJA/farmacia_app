@@ -1,4 +1,6 @@
-/* Estilos para la pantalla (modal) */
+/* ========================================= */
+/* ESTILOS DEL MODAL (PANTALLA)              */
+/* ========================================= */
 .factura-overlay {
   position: fixed;
   inset: 0;
@@ -39,7 +41,9 @@
   cursor: pointer;
 }
 
-/* Diseño del Ticket (Tamaño recibo) */
+/* ========================================= */
+/* DISEÑO DEL TICKET (TAMAÑO RECIBO)         */
+/* ========================================= */
 .factura-imprimible {
   background: white;
   width: 380px; /* Ancho típico de ticketera */
@@ -89,19 +93,22 @@
 
 .text-right { text-align: right; }
 
+/* ========================================= */
+/* TOTALES (Encapsulados para evitar choques)*/
+/* ========================================= */
 .ticket-totales {
   border-top: 2px solid #000;
   padding-top: 10px;
   font-size: 13px;
 }
 
-.linea {
+.ticket-totales .linea {
   display: flex;
   justify-content: space-between;
   margin-bottom: 4px;
 }
 
-.linea.total {
+.ticket-totales .linea.total {
   font-size: 18px;
   font-weight: bold;
   border-top: 2px dashed #000;

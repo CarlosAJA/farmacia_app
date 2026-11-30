@@ -1,30 +1,27 @@
-.gestion-ventas {
-  padding: 20px;
-  max-width: 1400px;
-  margin: 0 auto;
-}
-
+/* ========================================= */
+/* CABECERA (Ajustada para centrado)         */
+/* ========================================= */
 .header-ventas {
   display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
+  flex-direction: column; /* 👈 Apilamos el título y los botones */
+  align-items: center;    /* 👈 Centramos todo */
+  justify-content: center;
   margin-bottom: 20px;
-  flex-wrap: wrap;
   gap: 15px;
 }
 
-.gestion-ventas h1 {
-  color: #2c3e50;
-  margin: 0 0 5px;
+/* Botones dentro de la cabecera */
+.header-ventas > div:last-child {
+  display: flex;
+  gap: 10px;
 }
 
-.subtitulo {
-  color: #7f8c8d;
-  margin: 0;
-}
-
+/* ========================================= */
+/* FILTROS                                   */
+/* ========================================= */
 .filtros-ventas {
   display: flex;
+  justify-content: center; /* 👈 Centramos los filtros */
   gap: 12px;
   margin-bottom: 20px;
   flex-wrap: wrap;
@@ -39,24 +36,9 @@
   min-width: 160px;
 }
 
-.alerta {
-  padding: 10px 15px;
-  border-radius: 6px;
-  margin-bottom: 15px;
-}
-
-.alerta.error {
-  background: #fee;
-  color: #c0392b;
-  border-left: 4px solid #c0392b;
-}
-
-.alerta.exito {
-  background: #eafaf1;
-  color: #229954;
-  border-left: 4px solid #27ae60;
-}
-
+/* ========================================= */
+/* BADGES DE ESTADO                          */
+/* ========================================= */
 .badge-estado {
   padding: 3px 10px;
   border-radius: 12px;
@@ -65,28 +47,19 @@
   text-transform: capitalize;
 }
 
-.badge-estado.pendiente {
-  background: #fdebd0;
-  color: #b9770e;
-}
+.badge-estado.pendiente { background: #fdebd0; color: #b9770e; }
+.badge-estado.completada { background: #d4efdf; color: #196f3d; }
+.badge-estado.anulada { background: #fadbd8; color: #922b21; }
 
-.badge-estado.completada {
-  background: #d4efdf;
-  color: #196f3d;
-}
-
-.badge-estado.anulada {
-  background: #fadbd8;
-  color: #922b21;
-}
-
+/* ========================================= */
+/* ACCIONES DE TABLA                         */
+/* ========================================= */
 .acciones-tabla {
   display: flex;
   gap: 5px;
 }
 
-.btn-ver,
-.btn-anular {
+.btn-ver, .btn-anular {
   padding: 5px 10px;
   border: none;
   border-radius: 4px;
@@ -95,19 +68,12 @@
   font-weight: 600;
 }
 
-.btn-ver {
-  background: #3498db;
-  color: white;
-}
+.btn-ver { background: #3498db; color: white; }
+.btn-anular { background: #e74c3c; color: white; }
 
-.btn-anular {
-  background: #e74c3c;
-  color: white;
-}
-
-.btn-primario {
+.btn-excel {
   padding: 10px 20px;
-  background: #3498db;
+  background: #27ae60;
   color: white;
   border: none;
   border-radius: 6px;
@@ -115,7 +81,11 @@
   font-weight: 600;
   font-size: 14px;
 }
+.btn-excel:hover { background: #219150; }
 
+/* ========================================= */
+/* MODALES (Se quedan aquí porque son únicos) */
+/* ========================================= */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -137,21 +107,9 @@
   overflow-y: auto;
 }
 
-.modal-contenido h3 {
-  margin-top: 0;
-  color: #2c3e50;
-}
-
-.modal-contenido h4 {
-  margin-top: 20px;
-  color: #34495e;
-}
-
-.modal-detalle {
-  color: #34495e;
-  margin: 5px 0;
-  font-size: 14px;
-}
+.modal-contenido h3 { margin-top: 0; color: #2c3e50; }
+.modal-contenido h4 { margin-top: 20px; color: #34495e; text-align: left; } /* Corregido para que no se centre aquí */
+.modal-detalle { color: #34495e; margin: 5px 0; font-size: 14px; }
 
 .tabla-modal {
   width: 100%;
@@ -159,18 +117,14 @@
   margin-top: 10px;
 }
 
-.tabla-modal th,
-.tabla-modal td {
+.tabla-modal th, .tabla-modal td {
   padding: 8px 10px;
   border-bottom: 1px solid #eee;
   text-align: left;
   font-size: 13px;
 }
 
-.tabla-modal th {
-  background: #ecf0f1;
-  font-weight: 600;
-}
+.tabla-modal th { background: #ecf0f1; font-weight: 600; }
 
 .totales-modal {
   margin-top: 15px;
@@ -178,9 +132,7 @@
   font-size: 14px;
 }
 
-.totales-modal > div {
-  padding: 4px 0;
-}
+.totales-modal > div { padding: 4px 0; }
 
 .totales-modal .total {
   border-top: 2px solid #2c3e50;
@@ -195,27 +147,4 @@
   justify-content: flex-end;
   gap: 10px;
   margin-top: 20px;
-}
-
-.btn-secundario {
-  padding: 8px 16px;
-  background: #95a5a6;
-  color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-.btn-excel {
-  padding: 10px 20px;
-  background: #27ae60; /* Verde Excel */
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-weight: 600;
-  font-size: 14px;
-}
-.btn-excel:hover {
-  background: #219150;
 }

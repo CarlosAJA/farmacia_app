@@ -218,7 +218,7 @@ const GestionUsuarios = () => {
                     </div>
                     
                     <div className="form-botones">
-                        <button type="submit" className="btn-primario" disabled={cargando}>
+                        <button type="submit" className="btn-alta" disabled={cargando}>
                             {cargando ? 'Guardando...' : 'Registrar Empleado'}
                         </button>
                     </div>

@@ -23,13 +23,13 @@
   overflow-y: auto;
   overflow-x: hidden;
   background-color: #f4f6f9;
-  padding: 30px; /* Espacio alrededor del contenido */
+  padding: 30px;
 }
 
 /* ========================================= */
 /* CONTENEDOR GLOBAL DE MÓDULOS              */
 /* ========================================= */
-/* Forzamos a que todos los módulos tengan el mismo ancho y estén centrados */
+/* Agregamos .registrar-compra a la lista */
 .dashboard-container,
 .gestion-productos,
 .gestion-ventas,
@@ -40,10 +40,13 @@
 .gestion-cajas,
 .punto-venta,
 .gestion-movimientos,
-.historial-cajas {
+.historial-cajas,
+.registrar-compra,
+.gestion-clientes,
+.gestion-caja{
   width: 100%;
-  max-width: 1300px; /* Ancho máximo de la pantalla */
-  margin: 0 auto !important; /* Centrado horizontal absoluto */
+  max-width: 1300px;
+  margin: 0 auto !important;
   box-sizing: border-box;
 }
 
@@ -60,7 +63,10 @@
 .gestion-cajas h1,
 .punto-venta h1,
 .gestion-movimientos h1,
-.historial-cajas h1 {
+.historial-cajas h1,
+.registrar-compra h1,
+.gestion-clientes h1,
+.gestion-caja h1 {
   text-align: center !important;
   font-size: 32px;
   font-weight: 700;
@@ -77,27 +83,70 @@
 }
 
 /* ========================================= */
-/* ESTILOS DE TARJETAS (CARDS)               */
+/* ESTILOS DE TARJETAS Y TÍTULOS INTERNOS    */
 /* ========================================= */
-.card, .caja-card, .gestion-card, .card-grafico, .card-alertas {
+.card {
   background: #fff;
   border-radius: 8px;
   box-shadow: 0 4px 15px rgba(0,0,0,0.05);
   border: 1px solid #e0e0e0;
   padding: 20px;
+  margin-bottom: 20px;
 }
 
-/* ========================================= */
-/* ESTILOS DE TABLAS Y FORMULARIOS           */
-/* ========================================= */
-input, select, textarea {
-  font-family: inherit;
-  font-size: 14px;
-}
-
-/* Encabezado de sección (como "Nuevo Producto" o "Catálogo") */
 h2, h3 {
   text-align: center;
   color: #34495e;
   font-weight: 600;
+}
+
+/* ========================================= */
+/* BOTONES GENÉRICOS (Para todos los módulos)*/
+/* ========================================= */
+.btn-primario,
+.btn-secundario {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.btn-primario {
+  background: #3498db;
+  color: white;
+}
+
+.btn-primario:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-secundario {
+  background: #95a5a6;
+  color: white;
+}
+
+/* ========================================= */
+/* ALERTAS GLOBALES                          */
+/* ========================================= */
+.alerta {
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.alerta.error {
+  background: #fee; 
+  color: #c0392b; 
+  border-left: 4px solid #c0392b;
+}
+
+.alerta.exito {
+  background: #eafaf1; 
+  color: #229954; 
+  border-left: 4px solid #27ae60;
 }

@@ -139,8 +139,8 @@ export default function GestionVentas() {
   ];
 
   return (
-    <div className="gestion-ventas">
-      <div className="header-ventas">
+    <div className="header-ventas">
+      <div>
         <div>
           <h1>Gestión de Ventas</h1>
           <p className="subtitulo">

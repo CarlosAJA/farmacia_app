@@ -1,21 +1,6 @@
 /* =========================================================
-   ESTRUCTURA GENERAL
+   ESTRUCTURA DEL LAYOUT DE CAJA
    ========================================================= */
-.gestion-caja { 
-  padding: 30px; 
-  max-width: 1200px; 
-  margin: 0 auto; 
-  background: #f4f6f9;
-  min-height: calc(100vh - 60px);
-}
-
-.gestion-caja h1 { 
-  color: #2c3e50; 
-  margin-bottom: 25px; 
-  font-weight: 700;
-  text-align: center;
-}
-
 .caja-layout { 
   display: grid; 
   grid-template-columns: 1fr; 
@@ -23,36 +8,8 @@
 }
 
 .caja-layout.cierre { 
-  /* Le damos un poco más de espacio a la derecha (conteo) que a la izquierda (resumen) */
   grid-template-columns: 40% 60%; 
   gap: 25px; 
-}
-
-/* =========================================================
-   TARJETAS (CARDS)
-   ========================================================= */
-.caja-card {
-  background: #fff;
-  border-radius: 12px;
-  padding: 30px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
-  border: 1px solid #eef2f5;
-}
-
-.caja-card h2 { 
-  margin-top: 0; 
-  color: #2c3e50; 
-  font-size: 22px; 
-  border-bottom: 3px solid #3498db; 
-  padding-bottom: 12px; 
-  margin-bottom: 25px;
-}
-
-.subtitulo { 
-  color: #7f8c8d; 
-  font-size: 14px; 
-  margin-bottom: 25px; 
-  text-align: center;
 }
 
 /* =========================================================
@@ -71,21 +28,21 @@
   margin-bottom: 15px; 
   border-bottom: 1px dashed #ccc;
   padding-bottom: 8px;
+  text-align: center;
 }
 
 /* =========================================================
-   FILAS DE DENOMINACIONES (EL CORAZÓN DEL DISEÑO)
+   FILAS DE DENOMINACIONES (Imagen + Label + Input)
    ========================================================= */
 .denominacion-row {
   display: grid;
-  /* Fijamos el ancho de la primera columna para que quepa la imagen perfectamente */
   grid-template-columns: 110px 60px 80px; 
   align-items: center;
   padding: 10px 5px; 
   border-bottom: 1px solid #f0f0f0;
   transition: background 0.2s;
   border-radius: 6px;
-  gap: 10px; /* Espacio entre la imagen, el input y el subtotal */
+  gap: 10px; 
 }
 
 .denominacion-row:hover {
@@ -94,14 +51,12 @@
 
 .denominacion-info {
   display: flex;
-  flex-direction: column; /* 👈 AQUÍ HACEMOS LA MAGIA: Apilamos hacia abajo */
+  flex-direction: column; 
   align-items: center;
   justify-content: center;
   gap: 4px;
 }
 
-
-/* Aumentamos el tamaño de la imagen para que se vea bien */
 .denominacion-img {
   height: 45px; 
   width: 95px; 
@@ -114,7 +69,7 @@
 .denominacion-label { 
   font-weight: 700; 
   color: #2c3e50; 
-  font-size: 13px; /* Un tamaño ideal para que se lea bien debajo */
+  font-size: 13px; 
   text-align: center;
   white-space: nowrap; 
 }
@@ -201,7 +156,7 @@
 }
 
 /* =========================================================
-   BOTONES
+   BOTONES ESPECÍFICOS DE APERTURA / CIERRE
    ========================================================= */
 .w-100 { 
   width: 100%; 
@@ -234,7 +189,7 @@
    ========================================================= */
 @media (max-width: 1100px) {
   .caja-layout.cierre { 
-    grid-template-columns: 1fr; /* En pantallas más chicas, se pone uno abajo del otro */
+    grid-template-columns: 1fr; 
   }
 }
 

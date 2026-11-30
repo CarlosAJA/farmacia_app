@@ -1,19 +1,4 @@
-.registrar-compra {
-  padding: 20px;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-.registrar-compra h1 {
-  color: #2c3e50;
-  margin-bottom: 8px;
-}
-
-.subtitulo {
-  color: #7f8c8d;
-  margin-bottom: 20px;
-}
-
+/* ✅ CONSERVAMOS: Alertas específicas */
 .alerta.error {
   padding: 10px 15px;
   border-radius: 6px;
@@ -23,24 +8,12 @@
   margin-bottom: 15px;
 }
 
-.card {
-  background: #f8f9fa;
-  border: 1px solid #e0e0e0;
-  border-radius: 8px;
-  padding: 20px;
-  margin-bottom: 20px;
-}
-
-.card h2 {
-  color: #34495e;
-  font-size: 18px;
-  margin-bottom: 15px;
-}
-
+/* ✅ CONSERVAMOS: Formularios y Grids (Quitamos el duplicado de abajo) */
 .form-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: 2fr 2fr 1.5fr 1.5fr;
   gap: 15px;
+  align-items: end;
 }
 
 .form-grid-detalle {
@@ -76,6 +49,7 @@
   font-family: inherit;
 }
 
+/* ✅ CONSERVAMOS: Botones específicos de la compra */
 .btn-agregar {
   padding: 8px 16px;
   background: #27ae60;
@@ -91,6 +65,16 @@
   opacity: 0.9;
 }
 
+.btn-eliminar-detalle {
+  padding: 4px 8px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ✅ CONSERVAMOS: Tabla de detalles */
 .tabla-detalle {
   width: 100%;
   border-collapse: collapse;
@@ -111,15 +95,6 @@
   font-weight: 600;
 }
 
-.btn-eliminar-detalle {
-  padding: 4px 8px;
-  background: #e74c3c;
-  color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
 .sin-datos {
   color: #95a5a6;
   font-style: italic;
@@ -127,6 +102,7 @@
   text-align: center;
 }
 
+/* ✅ CONSERVAMOS: Totales y línea de tiempo */
 .totales-card {
   display: flex;
   justify-content: flex-end;
@@ -165,35 +141,4 @@
   justify-content: flex-end;
   gap: 10px;
   margin-bottom: 30px;
-}
-
-.btn-primario,
-.btn-secundario {
-  padding: 10px 24px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-weight: 600;
-  font-size: 15px;
-}
-
-.btn-primario {
-  background: #3498db;
-  color: white;
-}
-
-.btn-primario:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
-
-.btn-secundario {
-  background: #95a5a6;
-  color: white;
-}
-.form-grid {
-  display: grid;
-  grid-template-columns: 2fr 2fr 1.5fr 1.5fr; /* Proveedor y Almacén más anchos */
-  gap: 15px;
-  align-items: end;
 }
