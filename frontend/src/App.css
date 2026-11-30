@@ -1,4 +1,4 @@
-/* Layout principal sin desbordes */
+/* Layout principal: Menú a la izquierda, contenido a la derecha */
 .app-layout {
   display: flex;
   width: 100vw;
@@ -6,7 +6,7 @@
   overflow: hidden;
 }
 
-/* Menú lateral fijo */
+/* Menú lateral (Te gustó cómo quedó, así que lo dejamos igual) */
 .sidebar {
   width: 260px;
   min-width: 260px;
@@ -18,22 +18,25 @@
 /* Área de contenido */
 .app-main-content {
   flex: 1;
-  min-width: 0; 
+  min-width: 0;
   height: 100vh;
   overflow-y: auto;
   overflow-x: hidden;
   background-color: #f4f6f9;
-  
-  /* 👇 ESTAS 3 LÍNEAS CENTRAN EL CONTENIDO 👇 */
-  display: flex;
-  flex-direction: column;
-  align-items: center; 
+  padding: 20px; /* Espacio alrededor */
 }
 
-/* 👇 ESTO LE DA UN ANCHO MÁXIMO A LAS PANTALLAS Y LAS CENTRA 👇 */
+/* 👇 ESTO CENTRA TODOS LOS MÓDULOS (Dashboard, Ventas, Productos, etc.) 👇 */
 .app-main-content > * {
   width: 100%;
-  max-width: 1400px; /* Puedes ajustar esto si quieres que ocupe más o menos espacio */
-  padding: 20px;
+  max-width: 1400px; /* Ancho máximo para que no se estire al infinito */
+  margin: 0 auto;    /* 👈 'margin: 0 auto' es la magia para centrar */
   box-sizing: border-box;
+}
+
+/* 👇 ESTO CENTRA LOS TÍTULOS DE CADA PANTALLA 👇 */
+.app-main-content h1,
+.app-main-content .subtitulo,
+.app-main-content .subtitle {
+  text-align: center !important;
 }

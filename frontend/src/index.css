@@ -31,10 +31,13 @@ html, body {
 }
 
 #root {
-  width: 100vw; /* 👈 Ocupa todo el ancho, no 1126px */
+  width: 100vw;  /* 👈 Debe ocupar todo el ancho */
   height: 100vh;
+  margin: 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
+  max-width: none; /* 👈 Importante para que no se quede en 1126px */
 }
 
 h1, h2 {
