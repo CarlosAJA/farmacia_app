@@ -1,4 +1,6 @@
-/* Layout principal: Menú a la izquierda, contenido a la derecha */
+/* ========================================= */
+/* LAYOUT PRINCIPAL                          */
+/* ========================================= */
 .app-layout {
   display: flex;
   width: 100vw;
@@ -6,7 +8,6 @@
   overflow: hidden;
 }
 
-/* Menú lateral (Te gustó cómo quedó, así que lo dejamos igual) */
 .sidebar {
   width: 260px;
   min-width: 260px;
@@ -15,7 +16,6 @@
   overflow-y: auto;
 }
 
-/* Área de contenido */
 .app-main-content {
   flex: 1;
   min-width: 0;
@@ -23,20 +23,81 @@
   overflow-y: auto;
   overflow-x: hidden;
   background-color: #f4f6f9;
-  padding: 20px; /* Espacio alrededor */
+  padding: 30px; /* Espacio alrededor del contenido */
 }
 
-/* 👇 ESTO CENTRA TODOS LOS MÓDULOS (Dashboard, Ventas, Productos, etc.) 👇 */
-.app-main-content > * {
+/* ========================================= */
+/* CONTENEDOR GLOBAL DE MÓDULOS              */
+/* ========================================= */
+/* Forzamos a que todos los módulos tengan el mismo ancho y estén centrados */
+.dashboard-container,
+.gestion-productos,
+.gestion-ventas,
+.gestion-inventario,
+.gestion-compras,
+.gestion-sucursales,
+.gestion-usuarios,
+.gestion-cajas,
+.punto-venta,
+.gestion-movimientos,
+.historial-cajas {
   width: 100%;
-  max-width: 1400px; /* Ancho máximo para que no se estire al infinito */
-  margin: 0 auto;    /* 👈 'margin: 0 auto' es la magia para centrar */
+  max-width: 1300px; /* Ancho máximo de la pantalla */
+  margin: 0 auto !important; /* Centrado horizontal absoluto */
   box-sizing: border-box;
 }
 
-/* 👇 ESTO CENTRA LOS TÍTULOS DE CADA PANTALLA 👇 */
-.app-main-content h1,
-.app-main-content .subtitulo,
-.app-main-content .subtitle {
+/* ========================================= */
+/* TÍTULOS Y SUBTÍTULOS UNIFICADOS           */
+/* ========================================= */
+.dashboard-container h1,
+.gestion-productos h1,
+.gestion-ventas h1,
+.gestion-inventario h1,
+.gestion-compras h1,
+.gestion-sucursales h1,
+.gestion-usuarios h1,
+.gestion-cajas h1,
+.punto-venta h1,
+.gestion-movimientos h1,
+.historial-cajas h1 {
   text-align: center !important;
+  font-size: 32px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.subtitle, .subtitulo {
+  text-align: center !important;
+  color: #7f8c8d;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+/* ========================================= */
+/* ESTILOS DE TARJETAS (CARDS)               */
+/* ========================================= */
+.card, .caja-card, .gestion-card, .card-grafico, .card-alertas {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  border: 1px solid #e0e0e0;
+  padding: 20px;
+}
+
+/* ========================================= */
+/* ESTILOS DE TABLAS Y FORMULARIOS           */
+/* ========================================= */
+input, select, textarea {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+/* Encabezado de sección (como "Nuevo Producto" o "Catálogo") */
+h2, h3 {
+  text-align: center;
+  color: #34495e;
+  font-weight: 600;
 }
