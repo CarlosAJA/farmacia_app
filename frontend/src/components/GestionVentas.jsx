@@ -1,4 +1,4 @@
-import { useEffect, useState, useContext } from 'react'; // 👈 1. Agregado useContext
+import { useEffect, useState, useContext } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { AuthContext } from '../AuthContext';
 import Tabla from './Tabla';
@@ -14,8 +14,6 @@ export default function GestionVentas() {
   const [ventas, setVentas] = useState([]);
   const [cargando, setCargando] = useState(false);
   const [mensaje, setMensaje] = useState({ texto: '', tipo: '' });
-
-  // 👈 2. Eliminada la duplicación de ventaFactura
   const [ventaFactura, setVentaFactura] = useState(null);
 
   const [filtros, setFiltros] = useState({
@@ -66,7 +64,6 @@ export default function GestionVentas() {
     }
   };
 
-  // 👈 3. Implementada la función de exportación a Excel
   const handleExportar = () => {
     const columnasExcel = [
       { key: 'numero_factura', label: 'Nº Factura' },
@@ -79,11 +76,7 @@ export default function GestionVentas() {
       { key: 'cliente_nit', label: 'NIT/CI' },
       { key: 'cliente_celular', label: 'Celular' },
       { key: 'metodo_pago', label: 'Método de Pago' },
-      { 
-        key: 'total', 
-        label: 'Total (Bs.)', 
-        exportValue: (v) => Number(v.total) 
-      },
+      { key: 'total', label: 'Total (Bs.)', exportValue: (v) => Number(v.total) },
       { key: 'estado', label: 'Estado' },
     ];
     exportarAExcel(ventas, columnasExcel, 'Reporte_Ventas');
@@ -139,8 +132,9 @@ export default function GestionVentas() {
   ];
 
   return (
-    <div className="header-ventas">
-      <div>
+    <div className="gestion-ventas">
+      {/* Cabecera */}
+      <div className="header-ventas">
         <div>
           <h1>Gestión de Ventas</h1>
           <p className="subtitulo">
@@ -163,6 +157,7 @@ export default function GestionVentas() {
 
       {mensaje.texto && <div className={`alerta ${mensaje.tipo}`}>{mensaje.texto}</div>}
 
+      {/* Filtros */}
       <div className="filtros-ventas">
         <select
           value={filtros.estado}
@@ -196,6 +191,7 @@ export default function GestionVentas() {
         )}
       </div>
 
+      {/* Tabla */}
       <Tabla
         columnas={columnas}
         datos={ventas}
