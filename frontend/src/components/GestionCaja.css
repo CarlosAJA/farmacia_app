@@ -5,6 +5,9 @@
   display: grid; 
   grid-template-columns: 1fr; 
   gap: 25px; 
+  width: 100%;
+  max-width: 1200px; /* 👈 Limita el ancho del layout de caja */
+  margin: 0 auto;    /* 👈 Lo centra */
 }
 
 .caja-layout.cierre { 

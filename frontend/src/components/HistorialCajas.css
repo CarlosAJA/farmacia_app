@@ -24,11 +24,15 @@
 
 .header-cajas {
   display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
+  flex-direction: column; /* Apila verticalmente */
+  align-items: center;    /* Centra horizontalmente */
+  justify-content: center;
   margin-bottom: 20px;
-  flex-wrap: wrap;
   gap: 15px;
+  width: 100%;
+}
+.header-cajas h1 {
+  text-align: center !important;
 }
 
 .btn-excel, .btn-pdf {
